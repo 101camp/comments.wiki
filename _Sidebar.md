@@ -1,4 +1,5 @@
 - 84.2% [缩写公约](RlShortNames)
+- 42% [禁止事项](HbNotDoIt)
 
 ------
 
